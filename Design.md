@@ -1,4 +1,3 @@
-Auf dieser Seite werden die Gruppenergebnisse der Design-Phase gesammelt
 
 ## Klassendiagramm
 
